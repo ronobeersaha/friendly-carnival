@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="logo">📚 <span>Smart<span>Library</span></span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#login" class="btn small">Login</a>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="tag">SMART LIBRARY MANAGEMENT SYSTEM</p>
+        <h1>Manage Your Library <span>Smarter & Easier.</span></h1>
+        <p class="hero-text">
+          A simple digital library website for searching books, checking availability,
+          managing members and keeping library information organized.
+        </p>
+        <div class="hero-buttons">
+          <a href="#books" class="btn">Explore Books</a>
+          <a href="#about" class="btn outline">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="book-icon">📖</div>
+        <h3>Digital Library</h3>
+        <p>Everything you need to discover and manage books in one place.</p>
+        <div class="mini-stats">
+          <div><b>2,500+</b><small>Books</small></div>
+          <div><b>850+</b><small>Members</small></div>
+          <div><b>120+</b><small>Authors</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stat-grid">
+      <div><strong>2,500+</strong><span>Total Books</span></div>
+      <div><strong>1,850+</strong><span>Available Books</span></div>
+      <div><strong>850+</strong><span>Registered Members</span></div>
+      <div><strong>120+</strong><span>Book Categories</span></div>
+    </div>
+  </section>
+
+  <section id="books" class="section">
+    <div class="container">
+      <div class="section-title">
+        <p class="tag">BOOK COLLECTION</p>
+        <h2>Featured Books</h2>
+        <p>Explore some popular books from our library collection.</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="🔍 Search book, author or ISBN...">
+        <select>
+          <option>All Categories</option>
+          <option>Programming</option>
+          <option>Database</option>
+          <option>Networking</option>
+          <option>Literature</option>
+        </select>
+        <button class="btn">Search</button>
+      </div>
+
+      <div class="book-grid">
+        <article class="book-card">
+          <div class="cover blue">HTML<br>& CSS</div>
+          <div class="book-info">
+            <span class="available">Available</span>
+            <h3>HTML & CSS Design</h3>
+            <p>Jon Duckett</p>
+            <div class="book-meta"><span>ISBN: 978-1118008188</span><b>4 Copies</b></div>
+            <a href="#details" class="details">View Details →</a>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="cover purple">JAVA</div>
+          <div class="book-info">
+            <span class="available">Available</span>
+            <h3>Java: The Complete Reference</h3>
+            <p>Herbert Schildt</p>
+            <div class="book-meta"><span>ISBN: 978-1260440232</span><b>3 Copies</b></div>
+            <a href="#details" class="details">View Details →</a>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="cover orange">DB<br>MS</div>
+          <div class="book-info">
+            <span class="borrowed">Borrowed</span>
+            <h3>Database System Concepts</h3>
+            <p>Abraham Silberschatz</p>
+            <div class="book-meta"><span>ISBN: 978-0078022159</span><b>0 Copies</b></div>
+            <a href="#details" class="details">View Details →</a>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="cover green">C++</div>
+          <div class="book-info">
+            <span class="available">Available</span>
+            <h3>Object-Oriented Programming</h3>
+            <p>Robert Lafore</p>
+            <div class="book-meta"><span>ISBN: 978-0672323089</span><b>5 Copies</b></div>
+            <a href="#details" class="details">View Details →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section light">
+    <div class="container">
+      <div class="section-title">
+        <p class="tag">CATEGORIES</p>
+        <h2>Browse by Category</h2>
+      </div>
+      <div class="category-grid">
+        <div class="category">💻<h3>Programming</h3><p>420 Books</p></div>
+        <div class="category">🗄️<h3>Database</h3><p>210 Books</p></div>
+        <div class="category">🌐<h3>Networking</h3><p>180 Books</p></div>
+        <div class="category">🤖<h3>AI & Robotics</h3><p>160 Books</p></div>
+        <div class="category">📖<h3>Literature</h3><p>390 Books</p></div>
+        <div class="category">📊<h3>Business</h3><p>250 Books</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="details" class="section">
+    <div class="container dashboard">
+      <div class="section-title left">
+        <p class="tag">LIBRARY DASHBOARD</p>
+        <h2>Quick Management</h2>
+        <p>A clean overview for basic library management activities.</p>
+      </div>
+      <div class="dashboard-grid">
+        <div class="dash-card"><span>📚</span><h3>Book Management</h3><p>Add, update and organize library books.</p><a href="#books">Manage Books →</a></div>
+        <div class="dash-card"><span>👥</span><h3>Member Management</h3><p>Keep member information organized.</p><a href="#login">Manage Members →</a></div>
+        <div class="dash-card"><span>🔄</span><h3>Borrow & Return</h3><p>Track borrowed and returned books.</p><a href="#contact">View Records →</a></div>
+        <div class="dash-card"><span>📈</span><h3>Reports</h3><p>View simple library activity reports.</p><a href="#contact">View Reports →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="login" class="login-section">
+    <div class="login-card">
+      <p class="tag">MEMBER AREA</p>
+      <h2>Library Login</h2>
+      <p>Login form design for the library member/admin area.</p>
+      <form>
+        <label>Email / Student ID</label>
+        <input type="text" placeholder="Enter your ID or email">
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+        <button class="btn" type="submit">Login</button>
+      </form>
+      <small>Demo interface — no database or JavaScript is connected.</small>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div>
+        <p class="tag">ABOUT PROJECT</p>
+        <h2>Simple, Clean & Student-Friendly</h2>
+        <p>
+          Smart Library Management System is a small academic web project created
+          using only HTML and CSS. It demonstrates a modern library interface,
+          book collection, categories, dashboard cards and login design.
+        </p>
+      </div>
+      <div class="features">
+        <p>✓ Responsive layout</p>
+        <p>✓ Book search interface</p>
+        <p>✓ Category browsing</p>
+        <p>✓ Member login UI</p>
+        <p>✓ Library dashboard</p>
+        <p>✓ No JavaScript required</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="tag">CONTACT</p>
+        <h2>Need Library Help?</h2>
+        <p>Email: library@smartlibrary.com</p>
+        <p>Phone: +880 1700-000000</p>
+        <p>Address: Daffodil Smart City, Dhaka, Bangladesh</p>
+      </div>
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <div class="logo">📚 Smart<span>Library</span></div>
+    <p>© 2026 Smart Library Management System. Academic Project.</p>
+  </div>
+</footer>
+
+</body>
+</html>
